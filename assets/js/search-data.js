@@ -456,16 +456,6 @@ ninja.data = [{
           description: "Bare-metal Dell R740 &amp; Proxmox VE 9.3.1 enterprise security lab with OPNsense, Active Directory, Wazuh SIEM, and Kali Linux",
           section: "Projects",handler: () => {
               window.location.href = "/al-folio/projects/1_purple_team_homelab/";
-            },},{id: "projects-production-infrastructure-recovery-amp-hardening",
-          title: 'Production Infrastructure Recovery &amp;amp; Hardening',
-          description: "LVM storage expansion (100 GiB to 2.9 TiB), iSCSI cleanup, Apache Guacamole + TOTP recovery, and Kali xrdp setup",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/4_production_recovery/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/4_project/";
             },},{id: "projects-project-5",
           title: 'project 5',
           description: "a project with a background image",
