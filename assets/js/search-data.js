@@ -456,21 +456,6 @@ ninja.data = [{
           description: "Bare-metal Dell R740 &amp; Proxmox VE 9.3.1 enterprise security lab with OPNsense, Active Directory, Wazuh SIEM, and Kali Linux",
           section: "Projects",handler: () => {
               window.location.href = "/al-folio/projects/1_purple_team_homelab/";
-            },},{id: "projects-opnsense-multi-vlan-segmentation-amp-pbr",
-          title: 'OPNsense Multi-VLAN Segmentation &amp;amp; PBR',
-          description: "Network architecture with Proxmox bridges vmbr0-vmbr3, table mgmt PBR, VLANs 10-90, Dnsmasq + Option 6, and floating/per-VLAN firewall rules",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/2_opnsense_vlans/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/3_project/";
             },},{id: "projects-wazuh-siem-amp-sysmon64-detection-engineering",
           title: 'Wazuh SIEM &amp;amp; Sysmon64 Detection Engineering',
           description: "Wazuh 4.14.11 All-in-One SIEM with Sysmon64, PurpleLab-Audit-GPO, and custom rule 100100 false-positive tuning",
