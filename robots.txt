@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jtdc-liamg.github.io/al-folio/sitemap.xml
