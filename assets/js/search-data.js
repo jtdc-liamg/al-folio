@@ -456,16 +456,6 @@ ninja.data = [{
           description: "Bare-metal Dell R740 &amp; Proxmox VE 9.3.1 enterprise security lab with OPNsense, Active Directory, Wazuh SIEM, and Kali Linux",
           section: "Projects",handler: () => {
               window.location.href = "/al-folio/projects/1_purple_team_homelab/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/5_project/";
             },},{id: "projects-project-6",
           title: 'project 6',
           description: "a project with no image",
