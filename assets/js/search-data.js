@@ -451,16 +451,11 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-purple-team-homelab-architecture",
-          title: 'Purple Team Homelab Architecture',
-          description: "Bare-metal Dell R740 &amp; Proxmox VE 9.3.1 enterprise security lab with OPNsense, Active Directory, Wazuh SIEM, and Kali Linux",
+          section: "News",},{id: "projects-purple-team-homelab-purplelab-local",
+          title: 'Purple Team Homelab (purplelab.local)',
+          description: "End-to-end Dell R740 Proxmox VE, OPNsense multi-VLAN, Active Directory, and Wazuh SIEM + Sysmon64 lab",
           section: "Projects",handler: () => {
               window.location.href = "/al-folio/projects/1_purple_team_homelab/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
-          section: "Projects",handler: () => {
-              window.location.href = "/al-folio/projects/8_project/";
             },},{
         id: 'social-email',
         title: 'email',
